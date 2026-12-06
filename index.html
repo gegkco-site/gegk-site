@@ -80,7 +80,7 @@ footer{font-size:14px}
     e.preventDefault();
     var b=new URLSearchParams(new FormData(f)).toString();
     m.textContent='...';
-    fetch('https://chic-moxie-f86f15.netlify.app/',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:b})
+    fetch('https://incredible-brioche-2efd3c.netlify.app/',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:b})
       .then(function(r){if(!r.ok&&r.type!=='opaque')throw 0;m.textContent="you're on the list.";f.reset();s()})
       .catch(function(){m.textContent='something broke. try again.'});
   });
